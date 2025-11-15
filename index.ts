@@ -16,7 +16,6 @@ app.get('/',(req:Request,res:any)=> {
 
 const todosController = new TodosController();
 
-
 routes.get('/', todosController.GetTodos);           
 routes.get('/:id', todosController.GetTodoById);     
 routes.post('/',validateTodo, todosController.CreateTodo);        
